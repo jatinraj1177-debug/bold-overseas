@@ -14,24 +14,20 @@ name:"About Us",
 href:"/#about"
 },
 {
+name:"Study Destinations",
+href:"/#destinations"
+},
+{
 name:"Services",
 href:"/services"
 },
 {
-name:"Countries",
-href:"/destinations"
+name:"Resources",
+href:"/resources"
 },
 {
-name:"Universities",
-href:"/destinations"
-},
-{
-name:"Blog",
-href:"/#testimonials"
-},
-{
-name:"Contact",
-href:"/#footer"
+name:"Contact Us",
+href:"/contact"
 }
 ]
 
@@ -204,7 +200,7 @@ shadow-lg
 "
 >
 
-Book Call With CEO
+Book A Call With CEO
 
 </button>
 

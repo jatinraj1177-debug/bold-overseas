@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next'
 import { Inter, Caveat, Playfair_Display } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
+import FloatingButtons from '@/components/floating-buttons'
 import './globals.css'
 
 const inter = Inter({ 
@@ -48,6 +49,7 @@ export default function RootLayout({
     <html lang="en" className={`${inter.variable} ${caveat.variable} ${playfair.variable} bg-white`}>
       <body className="font-sans antialiased bg-white text-[#0B3B7A]">
         {children}
+        <FloatingButtons />
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>
